@@ -426,9 +426,7 @@
 		},
 		"ui": {
 			"class": "FlaggedRevsUIHooks",
-			"services": [
-				"ConnectionProvider"
-			]
+			"services": []
 		},
 		"scribunto": {
 			"class": "\\MediaWiki\\Extension\\FlaggedRevs\\Backend\\ScribuntoHooks",
