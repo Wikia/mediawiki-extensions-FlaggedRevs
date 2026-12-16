@@ -256,7 +256,7 @@ class FlaggableWikiPage extends WikiPage {
 			},
 			[
 				'touchedCallback' => function () {
-					return $this->getTouched();
+					return wfTimestampOrNull( TS_UNIX, $this->getTouched() );
 				}
 			]
 		);

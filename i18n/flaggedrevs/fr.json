@@ -32,7 +32,9 @@
 			"Verdy p",
 			"Wladek92",
 			"Zetud",
-			"Mahabarata"
+			"Mahabarata",
+			"SaldırganSincap",
+			"Eihel"
 		]
 	},
 	"action-autoreview": "avoir ses propres modifications marquées automatiquement comme « vérifiées »",
@@ -125,7 +127,7 @@
 	"revreview-editnotice": "'''Vos modifications seront affichées aux lecteurs une fois qu’un utilisateur disposant des droits nécessaires les aura acceptées.\n([[{{MediaWiki:Validationpage}}|aide]])'''",
 	"revreview-submitedit": "Soumettre les modifications",
 	"revreview-submitedit-title": "Soumettez vos modifications pour relecture",
-	"revreview-edited": "'''Les modifications seront affichées aux lecteurs dès qu’un utilisateur disposant des droits suffisants les aura acceptées.\n([[{{MediaWiki:Validationpage}}|aide]])'''\n\nIl y a actuellement [{{fullurl:{{FULLPAGENAMEE}}|oldid=$1&diff=cur}} $2 {{PLURAL:$2|modification|modifications}} en attente de relecture], {{PLURAL:$2|affichée|affichées}} ci-dessous.",
+	"revreview-edited": "'''Les modifications seront affichées aux lecteurs dès qu’un utilisateur disposant des droits suffisants les aura acceptées. ([[{{MediaWiki:Validationpage}}|aide]])'''\n\nIl y a actuellement [{{fullurl:{{FULLPAGENAMEE}}|oldid=$1&diff=cur}} $2 {{PLURAL:$2|modification|modifications}} en attente de relecture], {{PLURAL:$2|affichée|affichées}} ci-dessous.",
 	"revreview-edited-section": "Revenir à la section de la page nommée « [[#$1|$2]] ».",
 	"revreview-newest-basic": "[{{fullurl:{{FULLPAGENAMEE}}|oldid=$1&diff=cur}} $3 {{PLURAL:$3|modification|modifications}}] dans cette version {{PLURAL:$3|est|sont}} [[{{MediaWiki:Validationpage}}|en attente de relecture]].\nLa [{{fullurl:{{FULLPAGENAMEE}}|stable=1}} version stable] a été [{{fullurl:{{#Special:Log}}|type=review&page={{FULLPAGENAMEE}}}} vérifiée] le <i>$2</i>.",
 	"revreview-newest-basic-i": "[{{fullurl:{{FULLPAGENAMEE}}|action=info#mw-flaggedrevs-action-info-pages-waiting-for-review}} Les modifications des modèles] dans cette version sont [[{{MediaWiki:Validationpage}}|en attente de relecture]].\nLa [{{fullurl:{{FULLPAGENAMEE}}|stable=1}} version stable] a été [{{fullurl:{{#Special:Log}}|type=review&page={{FULLPAGENAMEE}}}} vérifiée] le <i>$2</i>.",
@@ -193,7 +195,7 @@
 	"log-action-filter-stable-config": "Nouvelle configuration",
 	"log-action-filter-stable-modify": "Configuration modifiée",
 	"log-action-filter-stable-reset": "Réinitialisation de la configuration",
-	"log-action-filter-stable-move_stable": "Configuration modifiée",
+	"log-action-filter-stable-move_stable": "Réinitialisation de la configuration",
 	"fr-revision-info-dialog": "Les informations ci-dessus sont fournies à nos lecteurs pour rester informés de l'état actuel du contenu de cette page.",
 	"fr-revision-info-dialog-review-button": "Revoir...",
 	"fr-revision-info-dialog-cancel-button": "Annuler",
